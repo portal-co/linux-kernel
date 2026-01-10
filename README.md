@@ -1,10 +1,11 @@
 # linux-kernel
 
 ## Description
-Project linux-kernel
+A reference to or fork of the Linux Kernel, possibly for custom builds or driver development.
 
 ## Goals
-- [ ] Add project goals
+- [ ] Maintain custom kernel patches/configs
+- [ ] Build kernel for target hardware
 
 ## Progress
 - [ ] Initial setup
